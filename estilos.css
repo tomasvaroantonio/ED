@@ -1,0 +1,424 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #F1F7F8;
+    line-height: 1.5;
+    font-size: 16px;
+}
+
+@font-face {
+    font-family: 'boston';
+    src: url(fuentes/BOSTON\ CAPS.ttf);
+}
+
+/* CABECERA */
+header {
+    background-color: #123047;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    padding: 15px 5%;
+}
+
+.cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 80px;
+    height: 80px;
+}
+
+.logo span {
+    color: #20BFA9;
+    font-family: 'boston', Arial, Helvetica, sans-serif;
+    font-size: 50px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #20BFA9;
+}
+
+/* PORTADA */
+.portada {
+    background-image: url(img/fondo.jpg);
+    background-color: #123047;
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.portada h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.portada p {
+    margin: 0 auto 20px;
+    font-size: 15px;
+}
+
+/* BOTONES */
+.boton {
+    display: inline-block;
+    background-color: #20BFA9;
+    color: #123047;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.boton:hover {
+    background-color: #69D9C8;
+}
+
+/* CONTENIDO PRINCIPAL */
+main {
+    width: 90%;
+    margin: 0 auto;
+    padding: 35px 25px;
+}
+
+section {
+    margin-bottom: 45px;
+}
+
+h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #20BFA9;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* TALLERES */
+.talleres {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.tarjeta {
+    position: relative;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #D5E5E8;
+}
+
+.icono {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.tarjeta h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+    color: #087E8B;
+}
+
+.tarjeta p {
+    font-size: 13px;
+    color: #526875;
+}
+
+.etiqueta {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: #20BFA9;
+    color: #123047;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 4px 8px;
+    border-radius: 10px;
+}
+
+/* CUÁNDO Y DÓNDE */
+.informacion {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.imagen {
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.imagen img {
+    width: 100%;
+    display: block;
+    border-radius: 6px;
+}
+
+.datos {
+    background-color: #E0F2F1;
+    border: 1px solid #B5DDDA;
+    border-radius: 8px;
+    padding: 25px;
+}
+
+.datos h3 {
+    color: #087E8B;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.datos p {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.datos .boton {
+    margin-top: 5px;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: #123047;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 12px;
+}
+
+footer p {
+    margin-bottom: 6px;
+}
+
+footer a {
+    color: #20BFA9;
+}
+
+/* CABECERA DE PÁGINA (PROGRAMA E INSCRIPCIÓN) */
+.cabecera-pagina {
+    margin-bottom: 35px;
+}
+
+.cabecera-pagina h1 {
+    font-size: 38px;
+    color: #123047;
+    margin-bottom: 10px;
+}
+
+.cabecera-pagina p {
+    font-size: 15px;
+    color: #526875;
+}
+
+/* TABLA DEL PROGRAMA */
+table.programa {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+table.programa caption {
+    caption-side: top;
+    text-align: left;
+    font-size: 16px;
+    font-weight: bold;
+    color: #123047;
+    margin-bottom: 12px;
+}
+
+table.programa th {
+    background-color: #123047;
+    color: white;
+    text-align: left;
+    padding: 12px 16px;
+    font-size: 14px;
+}
+
+table.programa td {
+    padding: 12px 16px;
+    font-size: 14px;
+    border-bottom: 1px solid #D5E5E8;
+    color: #263746;
+}
+
+table.programa tbody tr:nth-child(even) {
+    background-color: #E0F2F1;
+}
+
+table.programa tbody tr:hover {
+    background-color: #69D9C8;
+}
+
+/* LISTA DE NORMAS */
+ol.normas {
+    padding-left: 22px;
+}
+
+ol.normas li {
+    margin-bottom: 10px;
+    font-size: 15px;
+    color: #263746;
+}
+
+/* FORMULARIO DE INSCRIPCIÓN */
+.seccion-formulario {
+    width: 55%;
+    margin: 0 auto 45px;
+}
+
+form {
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #D5E5E8;
+    border-radius: 8px;
+}
+
+form p {
+    margin-bottom: 16px;
+}
+
+label {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #123047;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: #263746;
+    background-color: white;
+    border: 1px solid #B5DDDA;
+    border-radius: 6px;
+}
+
+textarea:focus {
+    border-color: #087E8B;
+}
+
+.talleres-formulario {
+    border: 1px solid #D5E5E8;
+    border-radius: 6px;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.talleres-formulario legend {
+    font-size: 14px;
+    font-weight: bold;
+    color: #123047;
+    padding: 0 6px;
+}
+
+.talleres-formulario label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: normal;
+    color: #263746;
+    margin-bottom: 0;
+}
+
+.seccion-formulario .boton {
+    background-color: #087E8B;
+    color: white;
+    border: none;
+}
+
+.seccion-formulario .boton:hover {
+    background-color: #20BFA9;
+    color: #123047;
+}
+
+/* MÓVIL */
+@media (max-width: 600px) {
+    .cabecera {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .logo {
+        flex-direction: column;
+        gap: 6px;
+        font-size: 20px;
+    }
+
+    .logo img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .logo span {
+        font-size: 32px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    main {
+        width: 100%;
+        padding: 25px 15px;
+    }
+
+    .portada h1, .cabecera-pagina h1 {
+        font-size: 28px;
+    }
+
+    .talleres, .informacion {
+        grid-template-columns: 1fr;
+    }
+
+    table.programa th, table.programa td {
+        padding: 10px 8px;
+        font-size: 12px;
+    }
+
+    .seccion-formulario {
+        width: 100%;
+    }
+
+    .talleres-formulario {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}

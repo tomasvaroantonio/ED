@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Inscripción</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <header class="cabecera">
+
+        <div class="logo">
+            <img src="img/Logo.png" alt="Logo Semana Tech">
+            <span>Semana Tech</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="programa.html">Programa</a>
+            <a href="inscripcion.html">Inscripción</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="cabecera-pagina">
+
+            <h1>Inscripción</h1>
+
+            <p>
+                Rellena el formulario. Los campos con asterisco
+                son obligatorios.
+            </p>
+
+        </section>
+
+        <section class="seccion-formulario" id="inscripcion">
+
+            <form action="#" method="post">
+
+                
+                <p>
+                    <label for="nombre">Nombre y apellidos *</label><br>
+                    <input type="text" id="nombre" name="nombre" required>
+                </p>
+
+    
+                <p>
+                    <label for="mail">Correo electrónico *</label><br>
+                    <input type="email" id="mail" name="mail" required>
+                </p>
+
+            
+                <p>
+                    <label for="curso">Curso *</label><br>
+
+                    <select id="curso" name="curso" required>
+
+                        <option value="">Elige tu curso...</option>
+                        <option value="eso">ESO</option>
+                        <option value="smr">Grado Medio SMR</option>
+                        <option value="dam">Grado Superior DAM</option>
+                        <option value="daw">Grado Superior DAW</option>
+
+                    </select>
+                </p>
+
+                <fieldset class="talleres-formulario">
+
+                    <legend>Talleres que te interesan</legend>
+
+                    <label>
+                        <input type="checkbox" name="talleres" value="robotica">
+                        Robótica
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="talleres" value="git">
+                        Git
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="talleres" value="seguridad">
+                        Seguridad
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="talleres" value="redes">
+                        Redes
+                    </label>
+
+                </fieldset>
+
+                
+                <p>
+                    <label for="comentarios">Comentarios</label><br>
+                    <textarea id="comentarios" name="comentarios" rows="5"></textarea>
+                </p>
+
+                <button type="submit" class="boton">
+                    Enviar inscripción
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>© 2027 Semana Tech · IES Bahía de Cádiz</p>
+        <p>Maquetado por: Nombre Apellido · 1º de DAW</p>
+
+    </footer>
+
+</body>
+</html>
